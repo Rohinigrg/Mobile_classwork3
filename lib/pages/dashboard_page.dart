@@ -1,4 +1,7 @@
-import 'package:flutter/widgets.dart';
+import 'package:classwork3/pages/areaofcircle_page.dart';
+import 'package:classwork3/pages/arithemetic_page.dart';
+import 'package:classwork3/pages/simpleInterest_page.dart';
+import 'package:classwork3/pages/student_details_page.dart';
 import 'package:material_ui/material_ui.dart';
 
 class DashboardPage extends StatefulWidget {
@@ -13,8 +16,12 @@ class _DashboardPageState extends State<DashboardPage> {
   int _selectedIndex=0;
 
   List<Widget> lstBottomScreen=[
-    const Area
-  ]
+    const ArithemeticPage(),
+    const AreaofcirclePage(),
+    const SimpleinterestPage(),
+    const StudentDetailsPage(),
+  ];
+
   @override
   Widget build(BuildContext context) {
     return Scaffold(
@@ -28,19 +35,19 @@ class _DashboardPageState extends State<DashboardPage> {
         items: const [
           BottomNavigationBarItem(
             icon: Icon(Icons.home), 
-            label: 'Home', 
+            label: 'Arithemetic', 
             ),
             BottomNavigationBarItem(
             icon: Icon(Icons.shopping_bag), 
-            label: 'Cart', 
+            label: 'AreaofCircle', 
             ), 
             BottomNavigationBarItem(
             icon: Icon(Icons.person), 
-            label: 'Profile', 
+            label: 'SI', 
             ),
             BottomNavigationBarItem(
             icon: Icon(Icons.person), 
-            label: 'About', 
+            label: 'StudentDetails', 
             ),   
 
         ],
