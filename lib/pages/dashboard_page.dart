@@ -16,7 +16,7 @@ class _DashboardPageState extends State<DashboardPage> {
   int _selectedIndex=0;
 
   List<Widget> lstBottomScreen=[
-    const ArithemeticPage(),
+    const ArithmeticPage(),
     const AreaofcirclePage(),
     const SimpleinterestPage(),
     const StudentDetailsPage(),
